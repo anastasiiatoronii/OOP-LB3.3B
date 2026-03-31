@@ -1,0 +1,13 @@
+﻿  UnitTest3.1.cpp
+D:\Student\ООП\LB3.3B\LB3.3B\CharLine_Public.cpp(2,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+  (compiling source file '/UnitTest3.1.cpp')
+      D:\Student\ООП\LB3.3B\LB3.3B\CharLine_Public.cpp(2,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+D:\Student\ООП\LB3.3B\LB3.3B\CharLine_Public.cpp(7,68): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest3.1.cpp')
+  
+D:\Student\ООП\LB3.3B\LB3.3B\CharLine.cpp(27,15): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest3.1.cpp')
+  
+  UnitTest3.1.vcxproj -> D:\Student\ООП\LB3.3B\x64\Debug\UnitTest3.1.dll

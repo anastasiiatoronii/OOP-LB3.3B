@@ -1,0 +1,5 @@
+﻿  Charline_public.cpp
+D:\Student\ООП\LB3.3B\LB3.3B\Charline_public.cpp(7,68): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  LB3.3B.cpp
+  Generating Code...
+  LB3.3B.vcxproj -> D:\Student\ООП\LB3.3B\x64\Debug\LB3.3B.exe
